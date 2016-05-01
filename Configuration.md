@@ -30,6 +30,9 @@ Supports: "JPG", "PNG", "GIF".
 
 Set the path to the overlayed image relative to the root directory. Only used if the method is set to "image".
 
+### Export (default: ivatar)
+Set the public path where avatars will be saved.
+
 ### Defaults
 Set the defaults to be used when identifiers are not set or cannot be matched.
 - Size : The default size in px
