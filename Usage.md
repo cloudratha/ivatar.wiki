@@ -1,5 +1,15 @@
-# Usage
-
+### Initializing Ivatar
+Using the App Container
+```php
+$ivatar = App::make('Ivatar');
+```
+Using the Facade
+```php
+...
+use Ivatar;
+...
+$ivatar = Ivatar::create(['text' => 'Gareth Cozens']);
+```
 ### Creating, Saving, & Fetching
 
 Create the Base Ivatar and save
