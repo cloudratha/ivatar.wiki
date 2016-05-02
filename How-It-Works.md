@@ -1,5 +1,3 @@
-# How It Works
-
 ### Initials
 When initializing the Ivatar by passing the "text" parameter through either the create, serve, or fetch methods. It will process the string and separate into either 1 or two characters (depending on initials config parameter).
 
@@ -44,3 +42,6 @@ $ivatar->create([
 To overlay an image define the path to the image in the config. Set the method to "image".
 Make sure that the image is at minimum the same resolution as your largest set size, to preserve image quality.
 When the image is overlayed it will resample to the same height as the Ivatar and center it's position. Transparency will be preserved, so the background color can persist. The default font color will be used with this method.
+
+### Fetching
+When an Ivatar is saved, the filename is exported as a MD5 hash of the options. When fetching the Ivatar with the same options it will first look to see if the file exists. If it does it will encode that file instead of generating a new one.
